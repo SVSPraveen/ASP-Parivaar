@@ -1,2 +1,4 @@
 backend/
 *.zip
+playwright-report/
+test-results/

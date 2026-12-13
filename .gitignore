@@ -8,6 +8,16 @@ yarn-debug.log*
 yarn-error.log*
 package-lock.json
 
+# Next.js build outputs
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# Playwright artifacts
+playwright-report/
+test-results/
+
 # Environment variables & secrets
 .env
 .env.*
